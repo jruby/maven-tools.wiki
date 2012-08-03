@@ -1,4 +1,4 @@
-ts allows to declare jar dependencies of a project. it follows DSL of Gemfile but (currently) it is not a DSL and file with declarations.
+*ts allows to declare jar dependencies of a project. it follows DSL of Gemfile but (currently) it is not a DSL and file with declarations.
 
 ## adding a maven repository ##
 
@@ -19,4 +19,25 @@ dependencies can be declared either in **Jarfile**
     jar 'org.slf4j:slf4j-simple', '> 1.6.2', '< 1.7.0'
     jar 'org.sonatype.aether:aether-api', '1.13'
 
-for possible versioin declaration see [Versions](https://github.com/torquebox/maven-tools/wiki/Versions)
+
+### maven like version ###
+
+```jar 'my.group.id:my-artifact-id', '1.2.3'```
+
+this will add the jar dependency for the maven artifact **my.group.id:my-artifact-id** with version **1.2.3**. this version will be treated as **maven version**, i.e. in case of a version conflict the one which is closer to project root will be used (see also: TODO link)
+
+### rubygem like version ###
+
+some example (see also: TODO link)
+
+    pom 'my.group:my-artifact-id', '=1.2.3'
+    jar 'my.group.id:artifact-id', '>1.2.3'
+    jar 'my.group:artifact-id', '>1.2.3', '=<2.0.1'
+
+the no version will default to **[0,)** (maven version range) which is **>=0** in the rubygems world.
+
+    jar 'group:artifact-id'
+
+the *not* version **!3.4.5** can not be mapped properly to a maven version ranges. **>3.4.5** is used instead in these (rare) cases.
+
+for the mapping from rubygem version to maven see [Versions](https://github.com/torquebox/maven-tools/wiki/Versions)
