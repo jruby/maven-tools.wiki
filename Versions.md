@@ -1,6 +1,6 @@
 # version conversions #
 
-mapping from rubygems like versions to maven version ranges. the mamven version ranges uses interval notation where 
+mapping from rubygems like versions to maven version ranges. the maven version ranges uses interval notation where 
 
 * **(** is start boundary excluding the boundery
 * **[** is start boundary including the boundery
