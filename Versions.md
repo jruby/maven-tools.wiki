@@ -1,6 +1,6 @@
 # version conversions #
 
-mapping from rubygems like versions to maven version ranges. the maven version ranges uses interval notation where 
+mapping from rubygems like versions to maven version ranges. the maven version ranges uses following interval:
 
 * **(** is start boundary excluding the boundery
 * **[** is start boundary including the boundery
@@ -32,24 +32,24 @@ the conversion leaves maven version ranges as they are, i.e. the conversion is i
     <td>>1.2</td><td>(1.2,)</td>
   </tr>
   <tr>
-    <td><1.2</td><td>[0,1.2)</td>
+    <td>&lt;1.2</td><td>[0,1.2)</td>
   </tr>
   <tr>
     <td>>=1.2</td><td>[1.2,)</td>
   </tr>
   <tr>
-    <td><=1.2</td><td>[0,1.2]</td>
+    <td>&lt;=1.2</td><td>[0,1.2]</td>
   </tr>
   <tr>
-    <td>>=1.2, <2.0</td><td>[1.2,2.0)</td>
+    <td>>=1.2, &lt;2.0</td><td>[1.2,2.0)</td>
   </tr>
   <tr>
-    <td>>=1.2, <=2.0</td><td>[1.2,2.0]</td>
+    <td>>=1.2, &lt;=2.0</td><td>[1.2,2.0]</td>
   </tr>
   <tr>
-    <td>>1.2, <2.0</td><td>(1.2,2.0)</td>
+    <td>>1.2, &lt;2.0</td><td>(1.2,2.0)</td>
   </tr>
   <tr>
-    <td>>1.2, <=2.0</td><td>(1.2,2.0]</td>
+    <td>>1.2, &lt;=2.0</td><td>(1.2,2.0]</td>
   </tr>
 </table>
