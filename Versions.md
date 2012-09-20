@@ -53,3 +53,5 @@ the conversion leaves maven version ranges as they are, i.e. the conversion is i
     <td>>1.2, &lt;=2.0</td><td>(1.2,2.0]</td>
   </tr>
 </table>
+
+**Important** a version without operator like **1.2.3** will be a maven version, i.e. **not** a maven version range.
