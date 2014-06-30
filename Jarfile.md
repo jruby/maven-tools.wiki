@@ -7,8 +7,11 @@ the maven central is default repostory and is always there. adding another repos
     repository :first, "http://example.com/repo"
     source 'second', "http://example.org/repo"
     source "http://example.org/repo/3"
-	
+	snapshot_repository :snapshots, "http://example.com/snapshots"
+    
 the first **name** option is only used for debug and can be omitted safely.
+
+**important** if you want ot use snapshot artifacts you need to use ```snapshot_repository``` declaration for the repository where the snapshots are hosted.
 	
 ## jar/pom dependencies ##
 
