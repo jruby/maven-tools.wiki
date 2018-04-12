@@ -2,7 +2,7 @@
 
 ## adding a maven repository ##
 
-the maven central is default repostory and is always there. adding another repository use following decalration
+the maven central is default repository and is always there. adding another repository use following declaration
 
     repository :first, "http://example.com/repo"
     source 'second', "http://example.org/repo"
