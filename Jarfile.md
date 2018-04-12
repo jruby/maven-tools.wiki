@@ -11,7 +11,7 @@ the maven central is default repostory and is always there. adding another repos
     
 the first **name** option is only used for debug and can be omitted safely.
 
-**important** if you want ot use snapshot artifacts you need to use ```snapshot_repository``` declaration for the repository where the snapshots are hosted.
+**important** if you want to use snapshot artifacts you need to use ```snapshot_repository``` declaration for the repository where the snapshots are hosted.
 	
 ## jar/pom dependencies ##
 
